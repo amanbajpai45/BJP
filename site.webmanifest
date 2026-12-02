@@ -1,0 +1,9 @@
+{
+  "name": "दोस्तों का अपना नेटवर्क",
+  "short_name": "अपना नेटवर्क",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14284b",
+  "theme_color": "#14284b",
+  "lang": "hi"
+}
