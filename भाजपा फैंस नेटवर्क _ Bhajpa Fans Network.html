@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>भाजपा फैंस नेटवर्क | Bhajpa Fans Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--saffron:#e8730c;--green:#146c3a;--navy:#1d3a6e;--ink:#1c2230;--paper:#fffaf2;--card:#fff;--line:#eadfce;--muted:#5d6574;--track:#f1e6d4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f3eee4;--paper:#161a22;--card:#1f2430;--line:#323948;--muted:#a5adbd;--green:#4cc07f;--navy:#7fa6ee;--track:#2b3242}}
+:root[data-theme="dark"]{--ink:#f3eee4;--paper:#161a22;--card:#1f2430;--line:#323948;--muted:#a5adbd;--green:#4cc07f;--navy:#7fa6ee;--track:#2b3242}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Mukta','Noto Sans Devanagari',system-ui,sans-serif;font-size:18px;line-height:1.65}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.flagbar{height:8px;background:linear-gradient(90deg,var(--saffron) 33%,#fff 33% 66%,var(--green) 66%)}
+header{position:sticky;top:0;background:var(--paper);border-bottom:3px solid var(--saffron);z-index:5}
+nav{display:flex;align-items:center;gap:10px;padding:6px 20px;max-width:1040px;margin:0 auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--ink);margin-right:auto}
+.logo svg{width:42px;height:42px}.logo b{color:var(--saffron)}
+.bn{display:grid;line-height:1.15}.bn b{font-size:1.2rem}.bn small{font-weight:600;font-size:.74rem;color:var(--muted)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs button{background:var(--card);border:1px solid var(--line);color:var(--ink);padding:5px 14px;border-radius:18px;font:inherit;font-size:.9rem;cursor:pointer}
+.tabs button.on{background:var(--saffron);color:#fff;border-color:var(--saffron)}
+.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.nc{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--saffron);padding:12px;display:grid;grid-template-columns:78px 1fr;gap:6px 12px;align-items:start}
+.nc.C{border-top-color:var(--green)}.nc.M{border-top-color:var(--navy)}.nc.O{border-top-color:#8a5a9e}
+.slot.ph{width:78px;height:96px;aspect-ratio:auto;border:0;font-weight:800;font-size:1.7rem;color:var(--muted)}
+.nc h3{margin:0;font-size:1.05rem;line-height:1.25}.nc .tg{font-size:.78rem;color:var(--saffron);font-weight:700;line-height:1.3;display:block}
+.nc p{margin:4px 0 0;font-size:.88rem;color:var(--muted);line-height:1.5;grid-column:1/-1}
+.nc .pick{margin-top:4px;font-size:.72rem;padding:0 8px}
+.q{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--navy);padding:14px 18px;margin:12px 0}
+.q .btn{margin:6px 8px 0 0}
+#menu{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;width:100%;justify-content:center;border-top:1px solid var(--line);margin-top:4px}
+#menu a{padding:6px 12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:3px solid transparent;white-space:nowrap}
+#menu a.on,#menu a:hover{color:var(--saffron);border-bottom-color:var(--saffron)}
+.ib{background:none;border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:5px 10px;font:inherit;cursor:pointer}
+#burger{display:none}
+@media(max-width:900px){#burger{display:block}#menu{display:none;flex-direction:column;overflow:visible;justify-content:flex-start}#menu.open{display:flex}#menu a{border-bottom:1px solid var(--line)}}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.page{display:none;padding:40px 0 56px;min-height:70vh}.page.on{display:block}
+h1{font-size:clamp(2.1rem,7vw,3.8rem);line-height:1.1;margin:0 0 14px;font-weight:800;max-width:16ch}
+h1 em{font-style:normal;background:linear-gradient(var(--saffron),var(--saffron)) 0 92%/100% 10px no-repeat}
+h2{font-size:1.9rem;margin:0 0 16px}
+.lead{max-width:62ch;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1fr 220px;gap:30px;align-items:center;margin-bottom:34px}
+.hero svg{width:100%;height:auto}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero svg{max-width:160px}}
+.btn{display:inline-block;background:var(--saffron);color:#fff;border:0;padding:11px 22px;font:inherit;font-weight:700;border-radius:4px;cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+.btn.alt{background:transparent;color:var(--green);border:2px solid var(--green)}.btn.yt{background:#c4302b}.btn.wa{background:#1a8f4a}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--saffron);padding:10px 18px;min-width:130px}
+.stat b{display:block;font-size:1.7rem;line-height:1.2}.stat span{font-size:.85rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--saffron);padding:14px 18px;text-decoration:none;color:var(--ink);display:block}
+.box:nth-child(even){border-left-color:var(--green)}.box:nth-child(3n){border-left-color:var(--navy)}
+.box h3{margin:0 0 4px;font-size:1.1rem}.box p{margin:0;color:var(--muted);font-size:.93rem}
+a.box:hover{border-color:var(--saffron)}
+.bio{display:grid;grid-template-columns:260px 1fr;gap:26px;align-items:start}
+.bio.flip{grid-template-columns:1fr 260px}.bio.flip figure{order:2}
+@media(max-width:700px){.bio,.bio.flip{grid-template-columns:1fr}.bio.flip figure{order:0}}
+figure{margin:0}figcaption{font-size:.85rem;color:var(--muted)}
+.slot{aspect-ratio:4/5;background:var(--track);border:2px dashed var(--saffron);display:grid;place-items:center;overflow:hidden;color:var(--muted)}
+.slot.has{border:0}.slot img{width:100%;height:100%;object-fit:cover;display:block}
+.slot .av{width:60%;opacity:.5}
+.pick{display:inline-block;margin-top:6px;font-size:.85rem;font-weight:600;color:var(--green);cursor:pointer;border:1px solid var(--green);padding:2px 10px;border-radius:14px}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within{outline:3px solid var(--green)}
+.bio h3{margin:0 0 8px;font-size:1.4rem}.bio p{margin:0 0 12px;max-width:62ch}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.soc a{border:1px solid var(--line);background:var(--card);padding:4px 12px;border-radius:20px;text-decoration:none;color:var(--ink);font-size:.9rem;font-weight:600}
+.soc a:hover{border-color:var(--saffron);color:var(--saffron)}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.chart{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--saffron);padding:16px 18px}
+.chart:nth-child(3n+2){border-top-color:var(--green)}.chart:nth-child(3n){border-top-color:var(--navy)}
+.chart h3{margin:0 0 2px;font-size:1.05rem}.chart small{display:block;color:var(--muted);margin-bottom:10px;font-size:.82rem}
+.row{display:grid;grid-template-columns:100px 1fr;gap:8px;align-items:center;margin:8px 0;font-size:.88rem}
+.track{background:var(--track);height:22px;position:relative}
+.fill{height:100%;background:var(--saffron);min-width:2px;transition:width .8s}
+.fill.g{background:var(--green)}.fill.n{background:var(--navy)}.fill.p{background:repeating-linear-gradient(45deg,var(--saffron) 0 6px,transparent 6px 10px);border:1px solid var(--saffron)}
+.val{position:absolute;right:6px;top:0;line-height:22px;font-weight:700;font-size:.82rem}
+.donut{width:150px;height:150px;border-radius:50%;margin:6px auto 12px;position:relative}
+.donut::after{content:"";position:absolute;inset:34px;border-radius:50%;background:var(--card)}
+.leg{font-size:.88rem}.leg i{display:inline-block;width:12px;height:12px;margin-right:5px}
+.note{margin-top:20px;padding:14px 18px;border-left:5px solid var(--navy);background:var(--card);font-size:.92rem;color:var(--muted);max-width:80ch}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);width:100%}
+label{font-weight:600;display:grid;gap:4px}
+form,.fm{display:grid;gap:14px;max-width:480px}
+.msg{min-height:1.5em;font-weight:600;color:var(--green)}.err{color:#c0392b}
+.demo{background:#fff3cd;color:#5c4400;border:1px solid #e6c65a;padding:10px 14px;font-size:.92rem;border-radius:4px}
+.otp{letter-spacing:.5em;font-size:1.4rem;text-align:center}
+.mcard{max-width:380px;border:3px solid var(--saffron);background:var(--card);padding:16px 20px;display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;margin-top:14px;border-radius:6px}
+.mcard svg{width:64px;height:64px}.mcard b{font-size:1.2rem}.mcard small{display:block;color:var(--muted)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.gal .slot{aspect-ratio:4/3}
+.ev{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 0;border-bottom:1px dashed var(--line)}
+.ev b{min-width:90px;color:var(--saffron)}.ev span{flex:1;min-width:180px}.ev .btn{margin:0}.ev.on .btn{background:var(--green)}
+#fb li,#members li{margin:6px 0;color:var(--muted)}
+footer{padding:26px 0 44px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="lotus" viewBox="0 0 64 64">
+<g fill="#f59a3a" stroke="#fff" stroke-width="1.2"><path transform="rotate(-62 32 52)" d="M32 52C23 42 23 25 32 12C41 25 41 42 32 52Z"/><path transform="rotate(62 32 52)" d="M32 52C23 42 23 25 32 12C41 25 41 42 32 52Z"/></g>
+<g fill="#e8730c" stroke="#fff" stroke-width="1.2"><path transform="rotate(-32 32 52)" d="M32 52C23 42 23 25 32 10C41 25 41 42 32 52Z"/><path transform="rotate(32 32 52)" d="M32 52C23 42 23 25 32 10C41 25 41 42 32 52Z"/></g>
+<path fill="#c85a00" stroke="#fff" stroke-width="1.2" d="M32 52C22 42 22 22 32 6C42 22 42 42 32 52Z"/>
+<path fill="none" stroke="#146c3a" stroke-width="4" stroke-linecap="round" d="M8 54Q20 60 32 55Q44 60 56 54"/>
+</symbol>
+<symbol id="avatar" viewBox="0 0 64 64"><circle cx="32" cy="22" r="12" fill="currentColor"/><path d="M8 62C8 44 20 38 32 38S56 44 56 62Z" fill="currentColor"/></symbol>
+</svg>
+<div class="flagbar"></div>
+<header><nav>
+<a class="logo" href="#home" aria-label="भाजपा फैंस नेटवर्क होम"><svg><use href="#lotus"/></svg><span class="bn"><b>भाजपा फैंस नेटवर्क</b><small>Bhajpa Fans Network</small></span></a>
+<button class="ib" id="theme" aria-label="थीम बदलें">🌓</button>
+<button class="ib" id="burger" aria-label="मेनू">☰</button>
+<div id="menu">
+<a href="#home">होम</a><a href="#neta">प्रमुख नेता</a><a href="#modi">मोदी</a><a href="#yogi">योगी</a><a href="#progress">UP प्रगति</a><a href="#yojana">योजनाएँ</a><a href="#events">कार्यक्रम</a><a href="#gallery">गैलरी</a><a href="#join">जुड़ें (OTP)</a><a href="#contact">संपर्क</a>
+</div></nav></header>
+
+<main>
+<section class="page" id="p-home"><div class="wrap">
+<div class="hero"><div>
+<h1>दोस्तों का <em>अपना</em> नेटवर्क</h1>
+<p class="lead">समर्थकों, कार्यकर्ताओं और दोस्तों का मंच, जहाँ हम मिलते हैं, जानकारी साझा करते हैं और अपने इलाके के लिए साथ काम करते हैं।</p>
+<a class="btn" href="#join">मोबाइल OTP से जुड़ें</a>
+<a class="btn yt" href="https://youtube.com/post/Ugkxh-1kWzLJwf-imhoNV883UTpFd0nZAsSg?si=YevT5omhZi3ifcPC" target="_blank" rel="noopener">मेरा YouTube चैनल</a>
+<a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+</div><svg viewBox="0 0 64 64" role="img" aria-label="कमल का फूल"><use href="#lotus"/></svg></div>
+<div class="stats"><div class="stat"><b id="cnt">0</b><span>इस डिवाइस पर जुड़े सदस्य</span></div><div class="stat"><b>₹30.25 लाख करोड़</b><span>UP GSDP 2024-25</span></div><div class="stat"><b>22</b><span>UP में एक्सप्रेसवे (योजना)</span></div></div>
+<div class="cards">
+<a class="box" href="#neta"><h3>प्रमुख नेता</h3><p>67 नेता, क्विज़ के साथ</p></a>
+<a class="box" href="#modi"><h3>नरेन्द्र मोदी</h3><p>जीवन और कार्यकाल</p></a>
+<a class="box" href="#yogi"><h3>योगी आदित्यनाथ</h3><p>जीवन और कार्यकाल</p></a>
+<a class="box" href="#progress"><h3>UP की प्रगति</h3><p>6 चार्ट में आँकड़े</p></a>
+<a class="box" href="#yojana"><h3>योजनाएँ</h3><p>खोजें और जानें</p></a>
+<a class="box" href="#events"><h3>कार्यक्रम</h3><p>आने की पुष्टि करें</p></a>
+<a class="box" href="#gallery"><h3>गैलरी</h3><p>अपनी फ़ोटो जोड़ें</p></a>
+</div></div></section>
+
+<section class="page" id="p-neta"><div class="wrap">
+<h2>भारत के प्रमुख नेता</h2>
+<p class="lead">इतिहास और आज की राजनीति के प्रमुख नेता, सभी प्रमुख दलों से। हर कार्ड पर “फ़ोटो” दबाकर अपनी फ़ोटो जोड़ें। पदों की जानकारी दिसंबर 2026 तक की खोज पर आधारित है और बदल सकती है, इसलिए सरकारी साइट से जाँच लें।</p><br>
+<div class="fm" style="max-width:none;grid-template-columns:1fr auto;align-items:end"><label>नाम या दल से खोजें<input id="nq" type="search"></label><button class="btn" id="quizb" type="button" style="margin:0">नेता पहचानो क्विज़</button></div>
+<div class="tabs" id="tabs"></div>
+<div id="quiz"></div>
+<p id="ncount" class="lead"></p>
+<div class="ng" id="ng"></div>
+</div></section>
+
+<section class="page" id="p-modi"><div class="wrap">
+<h2>नरेन्द्र मोदी</h2>
+<div class="bio">
+<figure><div class="slot" data-key="img_modi"><svg class="av"><use href="#avatar"/></svg></div><label class="pick">फ़ोटो चुनें<input type="file" accept="image/*"></label><figcaption>प्रधानमंत्री, भारत</figcaption></figure>
+<div><h3>गुजरात से दिल्ली तक</h3>
+<p>नरेन्द्र दामोदरदास मोदी का जन्म 17 सितम्बर 1950 को गुजरात के वडनगर में हुआ। वे लंबे समय तक RSS और भाजपा संगठन में काम करते रहे। 2001 से 2014 तक वे गुजरात के मुख्यमंत्री रहे। समर्थक इस दौर को राज्य में निवेश और बुनियादी ढाँचे पर ज़ोर के लिए याद करते हैं।</p>
+<p>2014 में भाजपा को लोकसभा में बहुमत मिलने के बाद वे भारत के प्रधानमंत्री बने और वाराणसी से सांसद चुने गए। उनकी सरकार की पहचान जन धन खाते, डिजिटल भुगतान, उज्ज्वला और आयुष्मान भारत जैसी योजनाओं से जुड़ी है, जिन्हें समर्थक गरीबों तक सीधी पहुँच का उदाहरण मानते हैं।</p>
+<div class="soc"><a href="https://x.com/narendramodi" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/narendramodi" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/narendramodi" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@narendramodi" target="_blank" rel="noopener">YouTube</a></div>
+</div></div></div></section>
+
+<section class="page" id="p-yogi"><div class="wrap">
+<h2>योगी आदित्यनाथ</h2>
+<div class="bio flip">
+<div><h3>गोरखपुर से लखनऊ तक</h3>
+<p>योगी आदित्यनाथ का जन्म 5 जून 1972 को उत्तराखंड के पौड़ी गढ़वाल जिले में हुआ। वे गोरखनाथ मठ से जुड़े हैं और गोरखपुर से पाँच बार सांसद रहे। मार्च 2017 में वे उत्तर प्रदेश के मुख्यमंत्री बने और 2022 में भाजपा की जीत के बाद दोबारा शपथ ली।</p>
+<p>समर्थक एक्सप्रेसवे, हवाई अड्डों, निवेश और कानून-व्यवस्था पर सख़्त रुख़ को उनके कार्यकाल की पहचान बताते हैं। आलोचक कुछ नीतियों और पुलिस कार्रवाइयों पर सवाल भी उठाते रहे हैं। दोनों पक्षों को जानना हर नागरिक के लिए ज़रूरी है।</p>
+<div class="soc"><a href="https://x.com/myogiadityanath" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/myogiadityanath" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/MYogiAdityanath" target="_blank" rel="noopener">Facebook</a></div>
+</div>
+<figure><div class="slot" data-key="img_yogi"><svg class="av"><use href="#avatar"/></svg></div><label class="pick">फ़ोटो चुनें<input type="file" accept="image/*"></label><figcaption>मुख्यमंत्री, उत्तर प्रदेश</figcaption></figure>
+</div></div></section>
+
+<section class="page" id="p-progress"><div class="wrap">
+<h2>उत्तर प्रदेश की प्रगति</h2>
+<p class="lead">फ़रवरी 2026 में UP सरकार ने अपना पहला आर्थिक सर्वेक्षण 2025-26 पेश किया। नीचे के आँकड़े उसी से लिए गए हैं। धारीदार पट्टी अनुमान या लक्ष्य है।</p><br>
+<div class="charts" id="charts"></div>
+<div class="note"><b>दूसरा पक्ष भी देखें:</b> UP की प्रति व्यक्ति आय राष्ट्रीय औसत का लगभग 53.5% है, जबकि आज़ादी के समय यह औसत के बराबर थी। द प्रिंट जैसे विश्लेषकों के अनुसार राज्य आज भी प्रति व्यक्ति आय में दूसरे सबसे निचले राज्यों में है, हालाँकि गरीबी घटाने में आगे रहा है। एक्सप्रेसवे की गिनती अलग रिपोर्टों में थोड़ी अलग मिलती है। यहाँ सर्वेक्षण की गिनती ली गई है।</div>
+</div></section>
+
+<section class="page" id="p-yojana"><div class="wrap">
+<h2>सरकारी योजनाएँ</h2>
+<p class="lead">योजना का नाम या शब्द लिखकर खोजें। पात्रता और ताज़ा नियम सरकारी पोर्टल पर ज़रूर जाँचें।</p><br>
+<div class="fm"><label>खोजें<input id="q" type="search" placeholder="जैसे: स्वास्थ्य, किसान, घर"></label></div><br>
+<div class="cards" id="sch"></div>
+</div></section>
+
+<section class="page" id="p-events"><div class="wrap">
+<h2>आने वाले कार्यक्रम</h2>
+<p class="lead">तारीख़ें उदाहरण हैं, असली कार्यक्रम यहाँ बदलें। आने की पुष्टि इसी डिवाइस पर सेव होती है।</p><br>
+<div id="evs"></div>
+</div></section>
+
+<section class="page" id="p-gallery"><div class="wrap">
+<h2>फ़ोटो गैलरी</h2>
+<p class="lead">हर बॉक्स में "फ़ोटो चुनें" से अपनी फ़ोटो जोड़ें। फ़ोटो इसी डिवाइस के ब्राउज़र में सेव रहती है।</p><br>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section class="page" id="p-join"><div class="wrap">
+<h2>नेटवर्क से जुड़ें</h2>
+<p class="lead">नाम और मोबाइल नंबर भरें, OTP से नंबर की पुष्टि करें और अपना सदस्य कार्ड पाएँ।</p><br>
+<form id="f1" novalidate>
+<label>नाम<input id="n" autocomplete="name"></label>
+<label>मोबाइल नंबर (10 अंक)<input id="m" inputmode="numeric" maxlength="10" autocomplete="tel"></label>
+<label>शहर / गाँव<input id="c"></label>
+<label>आप कैसे जुड़ना चाहते हैं?<select id="r"><option>समर्थक</option><option>स्वयंसेवक</option><option>कार्यकर्ता</option></select></label>
+<button class="btn" type="submit">OTP भेजें</button>
+</form>
+<form id="f2" novalidate hidden>
+<div class="demo" id="demo"></div>
+<label>6 अंकों का OTP<input id="o" class="otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label>
+<div><button class="btn" type="submit">OTP जाँचें</button><button class="btn alt" type="button" id="rs">दोबारा भेजें</button></div>
+</form>
+<div class="msg" id="msg" role="status"></div>
+<div id="card"></div>
+<h3 style="margin-top:26px">इस डिवाइस पर जुड़े सदस्य</h3><ul id="members"></ul>
+</div></section>
+
+<section class="page" id="p-contact"><div class="wrap">
+<h2>संपर्क और सुझाव</h2>
+<a class="btn yt" href="https://youtube.com/post/Ugkxh-1kWzLJwf-imhoNV883UTpFd0nZAsSg?si=YevT5omhZi3ifcPC" target="_blank" rel="noopener">हमारा YouTube चैनल</a>
+<div class="cards" style="margin:16px 0 28px">
+<div class="box"><h3>नरेन्द्र मोदी</h3><div class="soc"><a href="https://x.com/narendramodi" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/narendramodi" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/narendramodi" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@narendramodi" target="_blank" rel="noopener">YouTube</a></div></div>
+<div class="box"><h3>योगी आदित्यनाथ</h3><div class="soc"><a href="https://x.com/myogiadityanath" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/myogiadityanath" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/MYogiAdityanath" target="_blank" rel="noopener">Facebook</a></div></div>
+</div>
+<h3>अपना सुझाव लिखें</h3>
+<form id="ff" novalidate><label>नाम<input id="fn"></label><label>सुझाव<textarea id="ft" rows="3"></textarea></label><button class="btn" type="submit">भेजें</button><div class="msg" id="fm"></div></form>
+<ul id="fb"></ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">यह समर्थकों द्वारा बनाया गया अनौपचारिक मंच है और भारतीय जनता पार्टी की आधिकारिक वेबसाइट नहीं है। आँकड़ों का स्रोत: UP आर्थिक सर्वेक्षण 2025-26। नेताओं के विवरण संक्षिप्त हैं; पूरी जानकारी के लिए आधिकारिक स्रोत देखें। © 2026 भाजपा फैंस नेटवर्क</div></footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},Q=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var S={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}};
+function J(k,d){try{return JSON.parse(S.get(k))||d}catch(e){return d}}
+function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+
+/* router */
+var pages=['home','neta','modi','yogi','progress','yojana','events','gallery','join','contact'];
+function route(){var h=(location.hash||'#home').slice(1);if(pages.indexOf(h)<0)h='home';
+Q('.page').forEach(function(p){p.classList.toggle('on',p.id==='p-'+h)});
+Q('#menu a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+h)});
+$('menu').classList.remove('open');window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+
+$('burger').onclick=function(){$('menu').classList.toggle('open')};
+$('theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);r.setAttribute('data-theme',d?'light':'dark')};
+$('wa').href='https://wa.me/?text='+encodeURIComponent('भाजपा फैंस नेटवर्क से जुड़ें: दोस्तों का अपना नेटवर्क');
+
+/* charts */
+function bars(t,s,rows,max){var h='<div class="chart"><h3>'+t+'</h3><small>'+s+'</small>';
+rows.forEach(function(r){h+='<div class="row"><span>'+r[0]+'</span><div class="track"><div class="fill '+(r[2]||'')+'" data-w="'+(r[1]/max*100)+'" style="width:0"></div><span class="val">'+r[3]+'</span></div></div>'});return h+'</div>'}
+var h=bars('1. राज्य की अर्थव्यवस्था (GSDP)','₹ लाख करोड़',[['2016-17',13.30,'','13.30'],['2024-25',30.25,'g','30.25'],['2025-26 (अनु.)',36,'p','36']],36);
+h+=bars('2. प्रति व्यक्ति आय','₹ प्रति वर्ष',[['2016-17',54564,'','54,564'],['2024-25',109844,'g','1,09,844'],['2025-26 (लक्ष्य)',120000,'p','1,20,000']],120000);
+h+='<div class="chart"><h3>3. क्षेत्रों का हिस्सा</h3><small>2024-25, GSDP का %</small><div class="donut" style="background:conic-gradient(#e8730c 0 25.8%,#146c3a 25.8% 53%,#1d3a6e 53% 100%)" role="img" aria-label="कृषि 25.8, उद्योग 27.2, सेवा 47 प्रतिशत"></div><div class="leg"><i style="background:#e8730c"></i>कृषि 25.8% <i style="background:#146c3a"></i>उद्योग 27.2% <i style="background:#1d3a6e"></i>सेवा 47%</div></div>';
+h+=bars('4. राष्ट्रीय औसत के मुक़ाबले आय','राष्ट्रीय औसत = 100',[['आज़ादी के समय',100,'n','100'],['2014-15',50.2,'','50.2'],['2024-25',53.5,'g','53.5']],100);
+h+=bars('5. एक्सप्रेसवे (कुल 22)','सर्वेक्षण की गिनती',[['चालू',7,'g','7'],['निर्माणाधीन',3,'','3'],['प्रस्तावित',12,'p','12']],12);
+h+=bars('6. योजनाओं की पहुँच','करोड़ लोग / खाते',[['आयुष्मान',5.46,'','5.46'],['जन धन खाते',10.22,'g','10.22']],10.22);
+$('charts').innerHTML=h;
+requestAnimationFrame(function(){Q('.fill').forEach(function(e){e.style.width=e.dataset.w+'%'})});
+
+/* images: saved in this browser */
+function shrink(f,cb){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.75))};im.src=r.result};r.readAsDataURL(f)}
+function setImg(sl,src){sl.innerHTML='';var i=new Image();i.alt='फ़ोटो';i.src=src;sl.appendChild(i);sl.classList.add('has')}
+var g='';for(var i=1;i<=6;i++)g+='<figure><div class="slot" data-key="img_g'+i+'"><svg class="av"><use href="#lotus"/></svg></div><label class="pick">फ़ोटो '+i+' चुनें<input type="file" accept="image/*"></label></figure>';
+$('gal').innerHTML=g;
+Q('.slot[data-key]').forEach(function(s){var v=S.get(s.dataset.key);if(v)setImg(s,v)});
+document.addEventListener('change',function(e){var t=e.target;if(!t.closest||!t.closest('.pick')||!t.files[0])return;
+var sl=t.closest('figure').querySelector('.slot');shrink(t.files[0],function(d){setImg(sl,d);S.set(sl.dataset.key,d)})});
+
+/* schemes */
+var SC=[['आयुष्मान भारत','स्वास्थ्य','पात्र परिवारों को प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर।'],['जन धन योजना','बैंक खाता','ज़ीरो बैलेंस पर बैंक खाता, जिससे सीधे खाते में लाभ मिल सके।'],['उज्ज्वला योजना','रसोई गैस','गरीब परिवारों को मुफ़्त LPG कनेक्शन।'],['पीएम किसान','किसान','पात्र किसान परिवारों को साल में ₹6,000, तीन किस्तों में।'],['पीएम आवास योजना','घर','पात्र परिवारों को पक्का घर बनाने में सहायता।'],['स्वच्छ भारत मिशन','सफ़ाई शौचालय','शौचालय निर्माण और सफ़ाई को बढ़ावा।'],['डिजिटल इंडिया','डिजिटल UPI','डिजिटल भुगतान और ऑनलाइन सरकारी सेवाओं का विस्तार।']];
+function sch(q){q=q.trim().toLowerCase();var o='';SC.forEach(function(s){if(!q||(s[0]+s[1]+s[2]).toLowerCase().indexOf(q)>-1)o+='<div class="box"><h3>'+s[0]+'</h3><p>'+s[2]+'</p></div>'});$('sch').innerHTML=o||'<p>कोई योजना नहीं मिली।</p>'}
+sch('');$('q').oninput=function(){sch(this.value)};
+
+/* events */
+var EV=[['15 दिसं.','मोहल्ला बैठक: सदस्यों की पहली मुलाक़ात'],['22 दिसं.','रक्तदान शिविर'],['1 जन.','नववर्ष स्वच्छता अभियान']],going=J('going',{});
+function evs(){var o='';EV.forEach(function(e,i){var on=going[i];o+='<div class="ev'+(on?' on':'')+'"><b>'+e[0]+'</b><span>'+e[1]+'</span><button class="btn" data-i="'+i+'">'+(on?'✓ आप आ रहे हैं':'मैं आऊँगा')+'</button></div>'});$('evs').innerHTML=o}
+evs();$('evs').onclick=function(e){var i=e.target.dataset.i;if(i===undefined)return;going[i]=!going[i];S.set('going',JSON.stringify(going));evs()};
+
+/* members + OTP (demo) */
+var mem=J('members',[]);
+function showMem(){$('cnt').textContent=mem.length;$('members').innerHTML=mem.length?mem.map(function(x){return '<li>'+esc(x.name)+' ('+esc(x.city)+') - '+esc(x.role)+' - XXXXXX'+x.mobile.slice(-4)+'</li>'}).join(''):'<li>अभी कोई नहीं, पहले आप बनें।</li>'}
+showMem();
+var cur=null,otp='',exp=0,tries=0,cd=null;
+function say(t,bad){$('msg').className='msg'+(bad?' err':'');$('msg').textContent=t}
+function sendOtp(){var a=new Uint32Array(1);crypto.getRandomValues(a);otp=String(100000+a[0]%900000);exp=Date.now()+120000;tries=0;
+$('demo').innerHTML='<b>डेमो मोड:</b> असली SMS अभी जुड़ा नहीं है, इसलिए आपका OTP यहाँ दिख रहा है: <b>'+otp+'</b> (2 मिनट तक मान्य)';
+$('f2').hidden=false;$('o').value='';$('o').focus();var s=30,b=$('rs');b.disabled=true;clearInterval(cd);
+cd=setInterval(function(){s--;b.textContent=s>0?'दोबारा भेजें ('+s+')':'दोबारा भेजें';if(s<=0){b.disabled=false;clearInterval(cd)}},1000);b.textContent='दोबारा भेजें (30)'}
+$('f1').onsubmit=function(e){e.preventDefault();
+var n=$('n').value.trim(),m=$('m').value.trim(),c=$('c').value.trim();
+if(n.length<2)return say('कृपया अपना पूरा नाम लिखें।',1);
+if(!/^[6-9]\d{9}$/.test(m))return say('सही 10 अंकों का मोबाइल नंबर लिखें।',1);
+if(c.length<2)return say('अपना शहर या गाँव लिखें।',1);
+if(mem.some(function(x){return x.mobile===m}))return say('यह नंबर पहले से जुड़ा है।',1);
+cur={name:n,mobile:m,city:c,role:$('r').value};say('');sendOtp()};
+$('rs').onclick=function(){if(cur){sendOtp();say('नया OTP भेज दिया गया।')}};
+$('f2').onsubmit=function(e){e.preventDefault();
+if(!cur)return;
+if(Date.now()>exp)return say('OTP की समय सीमा खत्म हो गई। दोबारा भेजें।',1);
+if(tries>=3)return say('3 गलत कोशिशें हो चुकी हैं। नया OTP मँगाएँ।',1);
+if($('o').value.trim()!==otp){tries++;return say('OTP गलत है। बची कोशिशें: '+(3-tries),1)}
+cur.id='BFN-'+(1001+mem.length);cur.date=new Date().toLocaleDateString('hi-IN');mem.push(cur);S.set('members',JSON.stringify(mem));
+say('बधाई '+cur.name+'! आपका नंबर सत्यापित हो गया।');
+$('card').innerHTML='<div class="mcard"><svg><use href="#lotus"/></svg><div><b>'+esc(cur.name)+'</b><small>सदस्य ID: '+cur.id+'</small><small>'+esc(cur.role)+', '+esc(cur.city)+'</small><small>भाजपा फैंस नेटवर्क, '+cur.date+'</small></div></div><button class="btn alt" style="margin-top:12px" onclick="window.print()">कार्ड प्रिंट करें</button>';
+$('f2').hidden=true;$('f1').reset();cur=null;otp='';showMem()};
+
+/* neta */
+var NT=`महात्मा गांधी|H|स्वतंत्रता सेनानी|1869-1948। सत्य और अहिंसा के रास्ते स्वतंत्रता आंदोलन का नेतृत्व किया और राष्ट्रपिता कहलाए। चंपारण, दांडी मार्च और भारत छोड़ो आंदोलन उनके प्रमुख अभियान रहे।
+जवाहरलाल नेहरू|H|कांग्रेस · पहले प्रधानमंत्री|1889-1964। 1947 से 1964 तक प्रधानमंत्री रहे। बड़े बाँध, IIT और पंचवर्षीय योजनाएँ उनके दौर की पहचान हैं, जबकि 1962 के चीन युद्ध और कश्मीर नीति पर आलोचना भी होती है।
+सरदार वल्लभभाई पटेल|H|कांग्रेस · पहले उप-प्रधानमंत्री|1875-1950। पहले गृह मंत्री के रूप में सैकड़ों रियासतों के भारत में विलय में अहम भूमिका निभाई और “लौह पुरुष” कहलाए।
+डॉ. भीमराव आंबेडकर|H|संविधान निर्माता|1891-1956। संविधान की प्रारूप समिति के अध्यक्ष और स्वतंत्र भारत के पहले कानून मंत्री। छुआछूत के विरुद्ध और सामाजिक न्याय के लिए जीवन भर संघर्ष किया।
+सुभाष चंद्र बोस|H|स्वतंत्रता सेनानी|जन्म 1897। कांग्रेस अध्यक्ष रहे, फिर आज़ाद हिंद फ़ौज बनाई। लोग उन्हें आदर से “नेताजी” कहते हैं।
+डॉ. राजेंद्र प्रसाद|H|कांग्रेस · पहले राष्ट्रपति|1884-1963। संविधान सभा के अध्यक्ष रहे और 1950 से 1962 तक देश के पहले राष्ट्रपति रहे। बिहार से थे।
+लाल बहादुर शास्त्री|H|कांग्रेस · प्रधानमंत्री|1904-1966। 1964 से 1966 तक प्रधानमंत्री। “जय जवान, जय किसान” का नारा दिया और 1965 के युद्ध में देश का नेतृत्व किया।
+इंदिरा गांधी|H|कांग्रेस · प्रधानमंत्री|1917-1984। देश की पहली महिला प्रधानमंत्री। बैंकों का राष्ट्रीयकरण और 1971 की जीत उनके दौर में हुई। 1975-77 का आपातकाल आज भी कड़ी आलोचना का विषय है।
+जयप्रकाश नारायण|H|समाजवादी · “लोकनायक”|1902-1979। 1970 के दशक में ‘संपूर्ण क्रांति’ आंदोलन चलाया और आपातकाल का विरोध किया, जिसके बाद 1977 में जनता पार्टी बनी।
+पी.वी. नरसिम्हा राव|H|कांग्रेस · प्रधानमंत्री|1921-2004। 1991 से 1996 तक प्रधानमंत्री। वित्त मंत्री मनमोहन सिंह के साथ मिलकर 1991 में आर्थिक उदारीकरण की शुरुआत की।
+डॉ. मनमोहन सिंह|H|कांग्रेस · प्रधानमंत्री|1932-2024। अर्थशास्त्री; वित्त मंत्री (1991-96) और फिर प्रधानमंत्री (2004-14) रहे। मनरेगा और सूचना का अधिकार उनके दौर के कानून हैं।
+डॉ. ए.पी.जे. अब्दुल कलाम|H|पूर्व राष्ट्रपति|1931-2015। मिसाइल वैज्ञानिक और 11वें राष्ट्रपति (2002-07)। “मिसाइल मैन” कहलाए और विद्यार्थियों में बेहद लोकप्रिय थे।
+चौधरी चरण सिंह|H|किसान नेता · पूर्व प्रधानमंत्री|1902-1987। UP के मुख्यमंत्री और 1979-80 में प्रधानमंत्री रहे। किसानों के हक़ की राजनीति के लिए जाने जाते हैं; 2024 में भारत रत्न मिला।
+डॉ. श्यामा प्रसाद मुखर्जी|H|जनसंघ (भाजपा का पूर्वरूप)|1901-1953। 1951 में भारतीय जनसंघ की स्थापना की। जम्मू-कश्मीर में परमिट व्यवस्था के विरोध में आंदोलन के दौरान हिरासत में उनकी मृत्यु हुई।
+पं. दीनदयाल उपाध्याय|H|जनसंघ (भाजपा का पूर्वरूप)|1916-1968। जनसंघ के अध्यक्ष रहे और ‘एकात्म मानववाद’ का दर्शन दिया, जो भाजपा की वैचारिक धारा का हिस्सा माना जाता है।
+अटल बिहारी वाजपेयी|H|भाजपा · पूर्व प्रधानमंत्री|1924-2018। भाजपा के संस्थापक नेता, कवि और वक्ता। 1996, 1998-99 और 1999-2004 में प्रधानमंत्री रहे। पोखरण-2 परीक्षण और स्वर्णिम चतुर्भुज सड़क परियोजना उनके दौर में हुई।
+लालकृष्ण आडवाणी|H|भाजपा · पूर्व उप-प्रधानमंत्री|जन्म 1927। भाजपा के संस्थापकों में से एक, लंबे समय तक पार्टी अध्यक्ष और वाजपेयी सरकार में गृह मंत्री व उप-प्रधानमंत्री। 1990 की रथ यात्रा के लिए जाने जाते हैं; 2024 में भारत रत्न।
+डॉ. मुरली मनोहर जोशी|H|भाजपा · पूर्व अध्यक्ष|जन्म 1934। भौतिकी के प्रोफ़ेसर रहे, 1991-93 में भाजपा अध्यक्ष और वाजपेयी सरकार में शिक्षा मंत्री बने।
+सुषमा स्वराज|H|भाजपा · पूर्व विदेश मंत्री|1952-2019। दिल्ली की मुख्यमंत्री और 2014-19 में विदेश मंत्री रहीं। विदेश में फँसे भारतीयों की मदद के लिए खूब सराही गईं।
+अरुण जेटली|H|भाजपा · पूर्व वित्त मंत्री|1952-2019। सुप्रीम कोर्ट के वकील, वित्त और रक्षा मंत्री रहे। GST लागू करने (2017) में उनकी बड़ी भूमिका मानी जाती है।
+मनोहर पर्रिकर|H|भाजपा · गोवा के पूर्व CM|1955-2019। IIT बॉम्बे से पढ़े, गोवा के मुख्यमंत्री और 2014-17 में रक्षा मंत्री रहे। सादगी के लिए जाने जाते थे।
+नरेन्द्र मोदी|C|भाजपा · प्रधानमंत्री|जन्म 1950। 2001-14 गुजरात के मुख्यमंत्री, 2014 से प्रधानमंत्री; वाराणसी से सांसद। जन धन, उज्ज्वला, आयुष्मान भारत और डिजिटल इंडिया उनकी सरकार की पहचान हैं।
+द्रौपदी मुर्मू|C|राष्ट्रपति|जन्म 1958। ओडिशा के संथाल आदिवासी समुदाय से। शिक्षिका और पार्षद से राजनीति शुरू की, झारखंड की राज्यपाल रहीं और जुलाई 2022 में 15वीं राष्ट्रपति बनीं।
+अमित शाह|C|भाजपा · गृह मंत्री|जन्म 1964। 2014-20 भाजपा अध्यक्ष रहे और पार्टी के चुनावी रणनीतिकार माने जाते हैं। गांधीनगर से सांसद और केंद्रीय गृह मंत्री।
+राजनाथ सिंह|C|भाजपा · रक्षा मंत्री|जन्म 1951। UP के पूर्व मुख्यमंत्री, दो बार भाजपा अध्यक्ष (2005-09, 2013-14) और गृह मंत्री रहे; लखनऊ से सांसद।
+नितिन नबीन|C|भाजपा · राष्ट्रीय अध्यक्ष|जन्म 1980। बिहार से पाँच बार के विधायक। 20 जनवरी 2026 को निर्विरोध भाजपा के राष्ट्रीय अध्यक्ष बने और पार्टी के सबसे युवा अध्यक्ष हैं।
+जे.पी. नड्डा|C|भाजपा · स्वास्थ्य मंत्री|हिमाचल प्रदेश से। 2020 से जनवरी 2026 तक भाजपा अध्यक्ष रहे और केंद्र में स्वास्थ्य मंत्री हैं।
+नितिन गडकरी|C|भाजपा · सड़क परिवहन मंत्री|नागपुर से सांसद, पूर्व भाजपा अध्यक्ष (2010-13)। देश में राजमार्गों और एक्सप्रेसवे के विस्तार के लिए जाने जाते हैं।
+निर्मला सीतारमण|C|भाजपा · वित्त मंत्री|2019 से केंद्रीय वित्त मंत्री; इससे पहले 2017-19 में रक्षा मंत्री रहीं। लगातार कई आम बजट पेश कर चुकी हैं।
+एस. जयशंकर|C|भाजपा · विदेश मंत्री|पूर्व IFS अधिकारी; चीन और अमेरिका में राजदूत और फिर विदेश सचिव रहे। 2019 से विदेश मंत्री और राज्यसभा सांसद।
+शिवराज सिंह चौहान|C|भाजपा · कृषि मंत्री|मध्य प्रदेश के सबसे लंबे समय तक मुख्यमंत्री रहे (2005-18, 2020-23)। अब केंद्रीय कृषि और ग्रामीण विकास मंत्री।
+पीयूष गोयल|C|भाजपा · वाणिज्य मंत्री|चार्टर्ड अकाउंटेंट; मुंबई उत्तर से सांसद। वाणिज्य और उद्योग मंत्री, पहले रेल और ऊर्जा मंत्री रहे।
+धर्मेंद्र प्रधान|C|भाजपा · शिक्षा मंत्री|ओडिशा से, केंद्रीय शिक्षा मंत्री। पहले पेट्रोलियम मंत्री रहे और उज्ज्वला योजना से जुड़े रहे।
+नीतीश कुमार|C|JD(U) · राज्यसभा सांसद (NDA)|10 बार बिहार के मुख्यमंत्री बने। 2026 में राज्यसभा गए और 14 अप्रैल 2026 को CM पद छोड़ा।
+योगी आदित्यनाथ|M|भाजपा · उत्तर प्रदेश CM|जन्म 1972। गोरखनाथ मठ के महंत, गोरखपुर से पाँच बार सांसद। मार्च 2017 से UP के मुख्यमंत्री; एक्सप्रेसवे और निवेश पर ज़ोर, जबकि पुलिस कार्रवाइयों पर आलोचक सवाल उठाते हैं।
+देवेंद्र फडणवीस|M|भाजपा · महाराष्ट्र CM|नागपुर से। 2014-19 और फिर दिसंबर 2024 से मुख्यमंत्री; राज्य के सबसे युवा मुख्यमंत्रियों में गिने गए।
+मोहन यादव|M|भाजपा · मध्य प्रदेश CM|दिसंबर 2023 से मुख्यमंत्री; उज्जैन दक्षिण से विधायक और पहले उच्च शिक्षा मंत्री रहे।
+भजनलाल शर्मा|M|भाजपा · राजस्थान CM|दिसंबर 2023 से मुख्यमंत्री। पहली बार विधायक बनते ही मुख्यमंत्री चुने गए।
+पुष्कर सिंह धामी|M|भाजपा · उत्तराखंड CM|2021 से मुख्यमंत्री; 2022 में भाजपा की वापसी के बाद दोबारा बने। राज्य में समान नागरिक संहिता लागू करने के लिए चर्चित।
+विष्णुदेव साय|M|भाजपा · छत्तीसगढ़ CM|दिसंबर 2023 से मुख्यमंत्री। आदिवासी समुदाय से आते हैं और पहले केंद्रीय राज्य मंत्री रहे।
+भूपेंद्र पटेल|M|भाजपा · गुजरात CM|सितंबर 2021 से मुख्यमंत्री। 2022 के चुनाव में भाजपा को 156 सीटों की रिकॉर्ड जीत दिलाई।
+नायब सिंह सैनी|M|भाजपा · हरियाणा CM|मार्च 2024 से मुख्यमंत्री। 2024 के विधानसभा चुनाव में भाजपा को लगातार तीसरी जीत दिलाई।
+हिमंता बिस्वा सरमा|M|भाजपा · असम CM|2021 से मुख्यमंत्री; पहले कांग्रेस में थे। 2026 के चुनाव में भाजपा को 126 में से 82 सीटें मिलीं और वे दोबारा मुख्यमंत्री बने।
+मोहन चरण माझी|M|भाजपा · ओडिशा CM|जून 2024 से मुख्यमंत्री। ओडिशा में भाजपा की पहली सरकार का नेतृत्व कर रहे हैं।
+रेखा गुप्ता|M|भाजपा · दिल्ली CM|फ़रवरी 2025 से दिल्ली की मुख्यमंत्री। पहले दिल्ली नगर निगम में पार्षद रहीं।
+शुभेंदु अधिकारी|M|भाजपा · पश्चिम बंगाल CM|9 मई 2026 को शपथ ली और बंगाल के पहले भाजपा मुख्यमंत्री बने। पहले TMC में मंत्री थे और नंदीग्राम आंदोलन से चर्चा में आए।
+सम्राट चौधरी|M|भाजपा · बिहार CM|15 अप्रैल 2026 को शपथ ली और बिहार के पहले भाजपा मुख्यमंत्री बने। इससे पहले उप-मुख्यमंत्री (गृह) थे।
+चंद्रबाबू नायडू|M|TDP · आंध्र प्रदेश CM (NDA)|जून 2024 से मुख्यमंत्री और NDA के सहयोगी। पहले 1995-2004 और 2014-19 में भी CM रहे; अमरावती को राजधानी बनाने की योजना पर काम कर रहे हैं।
+राहुल गांधी|O|कांग्रेस · लोकसभा में नेता प्रतिपक्ष|जन्म 1970। रायबरेली से सांसद। भारत जोड़ो यात्रा (2022-23) निकाली और 2024 से लोकसभा में नेता प्रतिपक्ष हैं।
+मल्लिकार्जुन खड़गे|O|कांग्रेस · राष्ट्रीय अध्यक्ष|कर्नाटक से। अक्टूबर 2022 से कांग्रेस अध्यक्ष; राज्यसभा में नेता प्रतिपक्ष और पूर्व केंद्रीय मंत्री।
+सोनिया गांधी|O|कांग्रेस · वरिष्ठ नेता|सबसे लंबे समय तक कांग्रेस अध्यक्ष रहीं (1998-2017 और 2019-22)। राज्यसभा सांसद हैं।
+प्रियंका गांधी वाड्रा|O|कांग्रेस · सांसद|कांग्रेस महासचिव। 2024 के उपचुनाव में वायनाड से सांसद बनीं।
+ममता बनर्जी|O|TMC · पूर्व मुख्यमंत्री|2011 से 2026 तक पश्चिम बंगाल की मुख्यमंत्री। 2026 के चुनाव में TMC भाजपा से हार गई; उन्होंने नतीजों को अदालत में चुनौती देने की बात कही।
+अरविंद केजरीवाल|O|AAP · राष्ट्रीय संयोजक|पूर्व IRS अधिकारी, 2012 में AAP बनाई और दिल्ली के मुख्यमंत्री रहे। फ़रवरी 2025 में दिल्ली की सत्ता भाजपा के हाथ गई; पंजाब में AAP सरकार है।
+अखिलेश यादव|O|सपा · अध्यक्ष|2012-17 में UP के मुख्यमंत्री; कन्नौज से सांसद। 2024 लोकसभा में सपा को UP में सबसे ज़्यादा 37 सीटें मिलीं।
+एम.के. स्टालिन|O|DMK · अध्यक्ष|2021 से 2026 तक तमिलनाडु के मुख्यमंत्री। 2026 के चुनाव में DMK सत्ता से बाहर हुई।
+पिनराई विजयन|O|CPI(M) · केरल में नेता प्रतिपक्ष|2016 से 2026 तक केरल के मुख्यमंत्री। 2026 में LDF हारा और अब वे विधानसभा में नेता प्रतिपक्ष हैं।
+शरद पवार|O|NCP (शरदचंद्र पवार)|पूर्व केंद्रीय रक्षा और कृषि मंत्री, महाराष्ट्र के चार बार मुख्यमंत्री। छह दशक से ज़्यादा लंबा राजनीतिक करियर।
+उद्धव ठाकरे|O|शिवसेना (UBT)|2019-22 में महाराष्ट्र के मुख्यमंत्री और बाल ठाकरे के पुत्र। 2022 में शिवसेना टूटी, जिसके बाद शिंदे सरकार बनी।
+नवीन पटनायक|O|BJD · पूर्व मुख्यमंत्री|मार्च 2000 से जून 2024 तक ओडिशा के मुख्यमंत्री; उसके बाद भाजपा की सरकार बनी।
+मायावती|O|BSP · अध्यक्ष|चार बार उत्तर प्रदेश की मुख्यमंत्री रहीं और दलित राजनीति की प्रमुख नेता मानी जाती हैं।
+सी. जोसेफ विजय|O|TVK · तमिलनाडु CM|अभिनेता से नेता बने और TVK की स्थापना की। 10 मई 2026 को कांग्रेस के समर्थन वाली गठबंधन सरकार के मुख्यमंत्री बने।
+वी.डी. सतीशन|O|कांग्रेस · केरल CM|18 मई 2026 को शपथ ली। 2001 से परवूर के विधायक, पेशे से वकील। UDF 10 साल बाद सत्ता में लौटा।
+सिद्धारमैया|O|कांग्रेस · कर्नाटक CM|मई 2023 से मुख्यमंत्री (पहले 2013-18 भी)। समाजवादी पृष्ठभूमि के वरिष्ठ नेता।
+ए. रेवंत रेड्डी|O|कांग्रेस · तेलंगाना CM|दिसंबर 2023 से मुख्यमंत्री; पहले TDP में थे।
+उमर अब्दुल्ला|O|NC · जम्मू-कश्मीर CM|अक्टूबर 2024 से मुख्यमंत्री; पहले 2009-15 में भी CM रहे और पूर्व केंद्रीय मंत्री।
+भगवंत मान|O|AAP · पंजाब CM|मार्च 2022 से मुख्यमंत्री। राजनीति में आने से पहले कॉमेडियन थे और सांसद रहे।`.trim().split('\n').map(function(l){return l.split('|')});
+var grp='all',nq='';
+var TB=[['all','सभी'],['bjp','भाजपा'],['H','ऐतिहासिक'],['C','केंद्र और NDA'],['M','भाजपा/NDA मुख्यमंत्री'],['O','विपक्ष और अन्य दल']];
+function tabs(){$('tabs').innerHTML=TB.map(function(t){return '<button type="button" data-g="'+t[0]+'" class="'+(grp===t[0]?'on':'')+'">'+t[1]+'</button>'}).join('')}
+function ini(n){var w=n.split(' ').filter(function(s){return s.slice(-1)!=='.'})[0]||n;return w.charAt(0)}
+function nl(){var q=nq.trim().toLowerCase(),o='',n=0;
+NT.forEach(function(x,i){var okg=grp==='all'||(grp==='bjp'?x[2].indexOf('भाजपा')>-1:x[1]===grp);
+if(!okg||(q&&(x[0]+x[2]).toLowerCase().indexOf(q)<0))return;n++;
+o+='<figure class="nc '+x[1]+'"><div class="slot ph" data-key="nt_'+i+'">'+esc(ini(x[0]))+'</div><div><h3>'+esc(x[0])+'</h3><span class="tg">'+esc(x[2])+'</span><label class="pick">फ़ोटो<input type="file" accept="image/*"></label></div><p>'+esc(x[3])+'</p></figure>'});
+$('ng').innerHTML=o||'<p>कोई नेता नहीं मिला।</p>';$('ncount').textContent=n+' नेता दिख रहे हैं';
+Q('#ng .ph').forEach(function(s){var v=S.get(s.dataset.key);if(v)setImg(s,v)})}
+$('tabs').onclick=function(e){var gg=e.target.dataset.g;if(!gg)return;grp=gg;tabs();nl()};
+$('nq').oninput=function(){nq=this.value;nl()};
+function qz(){var a=Math.floor(Math.random()*NT.length),o=[a];while(o.length<4){var k=Math.floor(Math.random()*NT.length);if(o.indexOf(k)<0)o.push(k)}
+o.sort(function(){return Math.random()-.5});
+$('quiz').innerHTML='<div class="q"><b>यह कौन हैं?</b><p>'+esc(NT[a][3])+'</p>'+o.map(function(k){return '<button type="button" class="btn alt" data-k="'+k+'" data-a="'+a+'">'+esc(NT[k][0])+'</button>'}).join('')+'<div class="msg" id="qm"></div></div>'}
+$('quizb').onclick=qz;
+$('quiz').onclick=function(e){var b=e.target;if(b.id==='qn')return qz();if(b.dataset.k===undefined)return;
+var ok=b.dataset.k===b.dataset.a,m=$('qm');m.className='msg'+(ok?'':' err');m.textContent=ok?'सही जवाब!':'गलत। सही जवाब: '+NT[b.dataset.a][0];
+if(!$('qn')){var nb=document.createElement('button');nb.id='qn';nb.type='button';nb.className='btn';nb.textContent='अगला सवाल';m.parentNode.appendChild(nb)}};
+tabs();nl();
+
+/* feedback */
+var fb=J('fb',[]);function showFb(){$('fb').innerHTML=fb.map(function(x){return '<li><b>'+esc(x[0])+':</b> '+esc(x[1])+'</li>'}).join('')}showFb();
+$('ff').onsubmit=function(e){e.preventDefault();var n=$('fn').value.trim(),t=$('ft').value.trim();
+if(!n||t.length<3){$('fm').className='msg err';$('fm').textContent='नाम और सुझाव दोनों लिखें।';return}
+fb.push([n,t]);S.set('fb',JSON.stringify(fb));showFb();$('ff').reset();$('fm').className='msg';$('fm').textContent='धन्यवाद! सुझाव सेव हो गया।'};
+
+route();
+})();
+</script>
+</body>
+</html>
